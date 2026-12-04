@@ -1,12 +1,12 @@
 {
-    "version": "6.0.0",
+    "version": "6.1.0",
     "description": "Free and open-source analyzer, compiler, simulator and (experimental) synthesizer for VHDL",
     "homepage": "https://github.com/ghdl/ghdl/",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ghdl/ghdl/releases/download/v6.0.0/ghdl-mcode-6.0.0-mingw64.zip",
-            "hash": "c1562b2a4767e34d33159b536b5e36a8a38ebdb6e7672aa9969a4f4ac2cadffe"
+            "url": "https://github.com/ghdl/ghdl/releases/download/v6.1.0/ghdl-mcode-6.1.0-ucrt64.zip",
+            "hash": "ee092493ca1bb9c2b1b87fe125f181670e45bceede0ed557851e587952258c43"
         }
     },
     "bin": [
@@ -17,7 +17,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/ghdl/ghdl/releases/download/v$version/ghdl-mcode-$version-mingw64.zip"
+                "url": "https://github.com/ghdl/ghdl/releases/download/v$version/ghdl-mcode-$version-ucrt64.zip"
             }
         }
     }
