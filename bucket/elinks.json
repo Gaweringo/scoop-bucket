@@ -22,7 +22,7 @@
                 "url": "https://github.com/rkd77/elinks/releases/download/v$version/elinks-$versionb-win64.tar.xz"
             },
             "32bit": {
-                "url": "https://github.com/rkd77/elinks/releases/download/v$version/elinks-$versionb-win32.tar.xz"
+                "url": "https://github.com/rkd77/elinks/releases/download/v$version/elinks-$version-win32.tar.xz"
             }
         }
     }
