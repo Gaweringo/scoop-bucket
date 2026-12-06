@@ -19,10 +19,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/rkd77/elinks/releases/download/v$version/elinks-$version-win64.zip"
+                "url": "https://github.com/rkd77/elinks/releases/download/v$version/elinks-${version}b-win64.tar.xz"
             },
             "32bit": {
-                "url": "https://github.com/rkd77/elinks/releases/download/v$version/elinks-$version-win32.zip"
+                "url": "https://github.com/rkd77/elinks/releases/download/v$version/elinks-${version}b-win32.tar.xz"
             }
         }
     }
